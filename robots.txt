@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://samora-git.github.io/machelwild-africa/sitemap.xml

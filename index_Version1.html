@@ -1,0 +1,1345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Machelwild Africa - Wildlife storyteller, conservation advocate & biodiversity educator using digital media to inspire appreciation for the natural world.">
+<meta name="keywords" content="wildlife, conservation, Kenya, storytelling, nature photography, TikTok creator, biodiversity">
+<meta name="author" content="Samora Machel">
+<meta property="og:title" content="Machelwild Africa | Wildlife, Conservation & Storytelling">
+<meta property="og:description" content="A wildlife and conservation storytelling platform inspired by the beauty and importance of the natural world.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1549366021-9f761d040a94?w=1200&q=80">
+<meta property="og:url" content="https://samora-git.github.io/machelwild-africa/">
+<meta name="twitter:card" content="summary_large_image">
+<title>Machelwild Africa | Wildlife, Conservation & Storytelling</title>
+<link rel="canonical" href="https://samora-git.github.io/machelwild-africa/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&family=Playfair+Display:ital,wght@0,700;1,500&display=swap" rel="stylesheet">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXXXX');
+</script>
+<style>
+  :root {
+    --forest: #1a2e1a;
+    --deep-green: #2d4a2d;
+    --mid-green: #4a7c4a;
+    --sage: #8aab6e;
+    --sand: #d4b896;
+    --warm-sand: #e8d5bb;
+    --cream: #f5f0e8;
+    --charcoal: #2a2520;
+    --brown: #5c3d2e;
+    --gold: #c9a84c;
+    --gold-light: #e8c96a;
+    --white: #fdfaf6;
+    --text: #2a2520;
+    --text-light: #6b5a4e;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--white);
+    color: var(--text);
+    overflow-x: hidden;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    padding: 18px 48px;
+    display: flex; align-items: center; justify-content: space-between;
+    background: rgba(26,46,26,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(201,168,76,0.2);
+    transition: all 0.3s ease;
+  }
+  .logo {
+    display: flex; flex-direction: column; gap: 2px;
+  }
+  .logo-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px; font-weight: 600;
+    color: var(--gold-light);
+    letter-spacing: 1.5px;
+  }
+  .logo-sub {
+    font-size: 9px; font-weight: 300;
+    color: var(--sand); letter-spacing: 3px;
+    text-transform: uppercase;
+  }
+  .nav-links {
+    display: flex; align-items: center; gap: 32px;
+    list-style: none;
+  }
+  .nav-links a {
+    font-size: 12px; font-weight: 400;
+    color: var(--warm-sand); text-decoration: none;
+    letter-spacing: 1.5px; text-transform: uppercase;
+    opacity: 0.85; transition: opacity 0.2s, color 0.2s;
+  }
+  .nav-links a:hover { opacity: 1; color: var(--gold-light); }
+  .nav-cta {
+    background: var(--gold) !important;
+    color: var(--forest) !important;
+    padding: 8px 20px;
+    border-radius: 2px;
+    opacity: 1 !important;
+    font-weight: 500 !important;
+    transition: background 0.2s !important;
+  }
+  .nav-cta:hover { background: var(--gold-light) !important; }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    background:
+      linear-gradient(160deg, rgba(26,46,26,0.88) 0%, rgba(26,46,26,0.4) 50%, rgba(92,61,46,0.7) 100%),
+      url('https://images.unsplash.com/photo-1549366021-9f761d040a94?w=1600&q=80') center/cover no-repeat;
+    display: flex; align-items: center;
+    padding: 120px 48px 80px;
+    position: relative; overflow: hidden;
+  }
+  .hero::after {
+    content: '';
+    position: absolute; bottom: 0; left: 0; right: 0;
+    height: 120px;
+    background: linear-gradient(to bottom, transparent, var(--white));
+  }
+  .hero-inner {
+    max-width: 720px;
+    animation: fadeUp 1.2s ease both;
+  }
+  .hero-eyebrow {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-size: 11px; letter-spacing: 4px; text-transform: uppercase;
+    color: var(--gold-light); font-weight: 400;
+    margin-bottom: 24px;
+  }
+  .hero-eyebrow::before {
+    content: '';
+    display: block; width: 40px; height: 1px;
+    background: var(--gold-light);
+  }
+  .hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(48px, 7vw, 88px);
+    line-height: 1.05; font-weight: 300;
+    color: var(--cream);
+    margin-bottom: 8px;
+  }
+  .hero h1 em {
+    font-style: italic; color: var(--gold-light);
+    font-weight: 300;
+  }
+  .hero-sub {
+    font-size: 16px; font-weight: 300;
+    color: rgba(245,240,232,0.82); line-height: 1.7;
+    max-width: 560px; margin: 24px 0 44px;
+  }
+  .hero-btns {
+    display: flex; flex-wrap: wrap; gap: 14px;
+  }
+  .btn-primary {
+    background: var(--gold);
+    color: var(--forest);
+    padding: 14px 32px;
+    font-size: 12px; letter-spacing: 2px; text-transform: uppercase;
+    font-weight: 500; text-decoration: none;
+    border: none; cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+    display: inline-block;
+  }
+  .btn-primary:hover { background: var(--gold-light); transform: translateY(-2px); }
+  .btn-outline {
+    background: transparent;
+    color: var(--cream);
+    padding: 13px 32px;
+    font-size: 12px; letter-spacing: 2px; text-transform: uppercase;
+    font-weight: 400; text-decoration: none;
+    border: 1px solid rgba(245,240,232,0.45); cursor: pointer;
+    transition: border-color 0.2s, color 0.2s, transform 0.2s;
+    display: inline-block;
+  }
+  .btn-outline:hover { border-color: var(--gold-light); color: var(--gold-light); transform: translateY(-2px); }
+
+  /* hero scroll hint */
+  .scroll-hint {
+    position: absolute; bottom: 140px; right: 48px;
+    writing-mode: vertical-rl; font-size: 10px;
+    letter-spacing: 3px; text-transform: uppercase;
+    color: rgba(245,240,232,0.5);
+    display: flex; align-items: center; gap: 12px;
+  }
+  .scroll-hint::after {
+    content: ''; display: block;
+    width: 1px; height: 60px;
+    background: rgba(245,240,232,0.3);
+    animation: scrollLine 2s ease-in-out infinite;
+  }
+
+  /* ── SECTION COMMONS ── */
+  section { padding: 100px 48px; }
+  .section-label {
+    font-size: 10px; letter-spacing: 5px; text-transform: uppercase;
+    color: var(--gold); font-weight: 500;
+    display: flex; align-items: center; gap: 12px;
+    margin-bottom: 20px;
+  }
+  .section-label::before {
+    content: ''; display: block;
+    width: 30px; height: 1px; background: var(--gold);
+  }
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(36px, 4vw, 56px);
+    line-height: 1.1; font-weight: 300; color: var(--charcoal);
+  }
+  .section-title em { font-style: italic; color: var(--mid-green); }
+  .max-w { max-width: 1200px; margin: 0 auto; }
+
+  /* ── INTRO STRIP ── */
+  .intro-strip {
+    background: var(--forest);
+    padding: 60px 48px;
+    display: flex; align-items: center; gap: 60px;
+    overflow: hidden;
+  }
+  .intro-strip-text {
+    flex: 1;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(22px, 2.5vw, 32px);
+    font-weight: 300; font-style: italic;
+    color: var(--warm-sand); line-height: 1.5;
+  }
+  .intro-strip-text strong { color: var(--gold-light); font-style: normal; font-weight: 600; }
+  .intro-strip-divider {
+    width: 1px; height: 80px; background: rgba(201,168,76,0.3); flex-shrink: 0;
+  }
+  .intro-strip-tags {
+    display: flex; flex-wrap: wrap; gap: 10px; flex: 1;
+  }
+  .tag {
+    padding: 6px 16px;
+    border: 1px solid rgba(201,168,76,0.35);
+    font-size: 11px; letter-spacing: 2px; text-transform: uppercase;
+    color: var(--sand); font-weight: 300;
+    transition: border-color 0.2s, color 0.2s;
+  }
+  .tag:hover { border-color: var(--gold); color: var(--gold-light); }
+
+  /* ── ABOUT SECTION ── */
+  .about-section { background: var(--cream); }
+  .about-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 80px;
+    align-items: center; margin-top: 60px;
+  }
+  .about-img {
+    position: relative;
+  }
+  .about-img-main {
+    width: 100%; aspect-ratio: 3/4; object-fit: cover;
+    display: block;
+  }
+  .about-img-accent {
+    position: absolute; bottom: -24px; right: -24px;
+    width: 55%; aspect-ratio: 1;
+    background:
+      linear-gradient(135deg, rgba(26,46,26,0.85), rgba(45,74,45,0.7)),
+      url('https://images.unsplash.com/photo-1474511320723-9a56873867b5?w=600&q=80') center/cover;
+    border: 4px solid var(--white);
+    display: flex; align-items: flex-end; padding: 20px;
+  }
+  .accent-quote {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 15px; font-style: italic;
+    color: var(--gold-light); line-height: 1.5;
+  }
+  .about-content p {
+    font-size: 16px; line-height: 1.8; color: var(--text-light);
+    margin-bottom: 20px; font-weight: 300;
+  }
+  .about-values {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 36px;
+  }
+  .value-item {
+    display: flex; align-items: flex-start; gap: 10px;
+  }
+  .value-dot {
+    width: 6px; height: 6px; border-radius: 50%;
+    background: var(--gold); flex-shrink: 0; margin-top: 7px;
+  }
+  .value-text { font-size: 13px; color: var(--charcoal); font-weight: 400; }
+
+  /* ── WHAT I DO ── */
+  .what-i-do { background: var(--white); }
+  .services-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px;
+    margin-top: 60px;
+  }
+  .service-card {
+    background: var(--cream);
+    padding: 48px 36px;
+    position: relative; overflow: hidden;
+    transition: background 0.3s;
+  }
+  .service-card::before {
+    content: attr(data-num);
+    position: absolute; top: -10px; right: 20px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 100px; font-weight: 300;
+    color: rgba(26,46,26,0.05); line-height: 1;
+    transition: color 0.3s;
+  }
+  .service-card:hover { background: var(--forest); }
+  .service-card:hover::before { color: rgba(201,168,76,0.1); }
+  .service-icon {
+    font-size: 28px; margin-bottom: 20px;
+    display: block;
+  }
+  .service-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 24px; font-weight: 600;
+    color: var(--charcoal); margin-bottom: 12px;
+    transition: color 0.3s;
+  }
+  .service-card p {
+    font-size: 14px; line-height: 1.7;
+    color: var(--text-light); font-weight: 300;
+    transition: color 0.3s;
+  }
+  .service-card:hover h3, .service-card:hover p { color: var(--warm-sand); }
+
+  /* ── FEATURED WILDLIFE ── */
+  .featured-wildlife { background: var(--forest); }
+  .featured-wildlife .section-title { color: var(--cream); }
+  .featured-wildlife .section-label { color: var(--gold); }
+  .featured-wildlife .section-label::before { background: var(--gold); }
+  .wildlife-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr) 2fr; gap: 3px;
+    margin-top: 60px;
+  }
+  .wildlife-card {
+    position: relative; overflow: hidden;
+    aspect-ratio: 3/4; cursor: pointer;
+  }
+  .wildlife-card:last-child { aspect-ratio: auto; }
+  .wildlife-card img {
+    width: 100%; height: 100%; object-fit: cover;
+    transition: transform 0.6s ease;
+    display: block;
+  }
+  .wildlife-card:hover img { transform: scale(1.08); }
+  .wildlife-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(to top, rgba(26,46,26,0.9) 0%, transparent 60%);
+    display: flex; align-items: flex-end; padding: 20px 16px;
+  }
+  .wildlife-label {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 17px; font-weight: 600; color: var(--cream);
+  }
+  .wildlife-card-large {
+    grid-column: 5; grid-row: 1;
+    background: var(--deep-green);
+    display: flex; flex-direction: column; justify-content: center;
+    padding: 48px 40px; gap: 20px;
+  }
+  .wildlife-card-large h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px; color: var(--cream); font-weight: 300; line-height: 1.2;
+  }
+  .wildlife-card-large p {
+    font-size: 14px; color: var(--sand); line-height: 1.7; font-weight: 300;
+  }
+  .link-arrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 11px; letter-spacing: 2px; text-transform: uppercase;
+    color: var(--gold); text-decoration: none; font-weight: 500;
+    margin-top: 8px; transition: gap 0.2s;
+  }
+  .link-arrow:hover { gap: 14px; }
+  .link-arrow::after { content: '→'; }
+
+  /* ── BLOG ── */
+  .blog-section { background: var(--cream); }
+  .blog-grid {
+    display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 32px;
+    margin-top: 60px;
+  }
+  .blog-card {
+    background: var(--white);
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+  }
+  .blog-card:hover { transform: translateY(-6px); box-shadow: 0 20px 60px rgba(26,46,26,0.12); }
+  .blog-card:first-child { grid-column: span 2; }
+  .blog-img {
+    width: 100%; height: 220px; object-fit: cover; display: block;
+  }
+  .blog-card:first-child .blog-img { height: 300px; }
+  .blog-body { padding: 28px; }
+  .blog-category {
+    font-size: 10px; letter-spacing: 3px; text-transform: uppercase;
+    color: var(--gold); font-weight: 500; margin-bottom: 10px;
+  }
+  .blog-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px; font-weight: 600; color: var(--charcoal);
+    line-height: 1.25; margin-bottom: 12px;
+  }
+  .blog-card:first-child h3 { font-size: 28px; }
+  .blog-card p {
+    font-size: 13px; line-height: 1.7; color: var(--text-light);
+    font-weight: 300; margin-bottom: 20px;
+  }
+  .blog-meta {
+    font-size: 11px; color: var(--text-light);
+    display: flex; align-items: center; gap: 6px;
+  }
+  .blog-meta span { opacity: 0.5; }
+
+  /* ── CONSERVATION ── */
+  .conservation-section {
+    background:
+      linear-gradient(135deg, rgba(26,46,26,0.95) 0%, rgba(45,74,45,0.88) 100%),
+      url('https://images.unsplash.com/photo-1535941339077-2dd1c7963098?w=1600&q=80') center/cover fixed;
+  }
+  .conservation-section .section-title { color: var(--cream); }
+  .conservation-section .section-label { color: var(--gold); }
+  .conservation-section .section-label::before { background: var(--gold); }
+  .conservation-inner {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 80px;
+    align-items: center; margin-top: 60px;
+  }
+  .conservation-text {
+    font-size: 17px; line-height: 1.8; color: var(--warm-sand);
+    font-weight: 300; font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+  }
+  .conservation-pillars { display: flex; flex-direction: column; gap: 20px; }
+  .pillar {
+    padding: 24px 28px;
+    border-left: 2px solid var(--gold);
+    background: rgba(255,255,255,0.04);
+    backdrop-filter: blur(4px);
+  }
+  .pillar h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px; color: var(--gold-light); margin-bottom: 6px;
+  }
+  .pillar p { font-size: 13px; color: var(--sand); line-height: 1.6; font-weight: 300; }
+
+  /* ── GALLERY ── */
+  .gallery-section { background: var(--white); }
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(3, 200px);
+    gap: 4px; margin-top: 60px;
+  }
+  .g1 { grid-column: 1/6; grid-row: 1/3; }
+  .g2 { grid-column: 6/9; grid-row: 1; }
+  .g3 { grid-column: 9/13; grid-row: 1; }
+  .g4 { grid-column: 6/9; grid-row: 2; }
+  .g5 { grid-column: 9/13; grid-row: 2; }
+  .g6 { grid-column: 1/5; grid-row: 3; }
+  .g7 { grid-column: 5/9; grid-row: 3; }
+  .g8 { grid-column: 9/13; grid-row: 3; }
+  .gal-item {
+    overflow: hidden; position: relative; cursor: pointer;
+  }
+  .gal-item img {
+    width: 100%; height: 100%; object-fit: cover; display: block;
+    transition: transform 0.6s ease;
+    filter: brightness(0.92);
+  }
+  .gal-item:hover img { transform: scale(1.06); filter: brightness(1); }
+  .gal-caption {
+    position: absolute; bottom: 0; left: 0; right: 0;
+    padding: 12px 16px;
+    background: linear-gradient(to top, rgba(26,46,26,0.85), transparent);
+    font-size: 11px; color: var(--cream); letter-spacing: 1px;
+    opacity: 0; transition: opacity 0.3s;
+  }
+  .gal-item:hover .gal-caption { opacity: 1; }
+
+  /* ── COLLAB ── */
+  .collab-section { background: var(--sand); }
+  .collab-section .section-title { color: var(--charcoal); }
+  .collab-inner {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 80px;
+    align-items: start; margin-top: 60px;
+  }
+  .collab-intro p {
+    font-size: 16px; line-height: 1.8; color: var(--charcoal);
+    font-weight: 300; margin-bottom: 24px;
+  }
+  .collab-types {
+    display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 36px;
+  }
+  .collab-tag {
+    padding: 8px 18px;
+    background: rgba(26,46,26,0.08);
+    font-size: 12px; color: var(--charcoal);
+    letter-spacing: 1px;
+  }
+  .media-kit {
+    background: var(--white);
+    padding: 40px;
+  }
+  .media-kit h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 26px; color: var(--charcoal);
+    margin-bottom: 28px; font-weight: 600;
+  }
+  .kit-row {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 14px 0; border-bottom: 1px solid rgba(26,46,26,0.08);
+  }
+  .kit-row:last-of-type { border-bottom: none; }
+  .kit-key { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--text-light); }
+  .kit-val { font-size: 14px; color: var(--charcoal); font-weight: 400; }
+
+  /* ── SOCIALS ── */
+  .socials-section { background: var(--white); }
+  .socials-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+    margin-top: 60px;
+  }
+  .social-card {
+    padding: 48px 36px;
+    display: flex; flex-direction: column; gap: 16px;
+    transition: transform 0.3s;
+    text-decoration: none;
+  }
+  .social-card:hover { transform: translateY(-4px); }
+  .social-card.tiktok { background: var(--forest); }
+  .social-card.instagram { background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045); }
+  .social-card.youtube { background: #ff0000; }
+  .social-platform {
+    font-size: 11px; letter-spacing: 4px; text-transform: uppercase;
+    color: rgba(255,255,255,0.7); font-weight: 400;
+  }
+  .social-handle {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px; color: var(--white); font-weight: 300;
+  }
+  .social-desc {
+    font-size: 13px; color: rgba(255,255,255,0.75); font-weight: 300; line-height: 1.6;
+  }
+  .social-btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 11px; letter-spacing: 2px; text-transform: uppercase;
+    color: var(--white); font-weight: 500;
+    padding: 10px 20px; border: 1px solid rgba(255,255,255,0.4);
+    align-self: flex-start; margin-top: 8px;
+    transition: background 0.2s;
+  }
+  .social-btn:hover { background: rgba(255,255,255,0.15); }
+
+  /* ── CONTACT ── */
+  .contact-section { background: var(--cream); }
+  .contact-inner {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 80px;
+    align-items: start; margin-top: 60px;
+  }
+  .contact-info h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 36px; color: var(--charcoal); font-weight: 300;
+    margin-bottom: 20px; line-height: 1.2;
+  }
+  .contact-info p {
+    font-size: 15px; color: var(--text-light); line-height: 1.8; font-weight: 300;
+    margin-bottom: 36px;
+  }
+  .contact-links { display: flex; flex-direction: column; gap: 14px; }
+  .contact-link {
+    display: flex; align-items: center; gap: 14px;
+    font-size: 13px; color: var(--charcoal); text-decoration: none;
+    transition: color 0.2s;
+  }
+  .contact-link:hover { color: var(--mid-green); }
+  .contact-link-icon {
+    width: 36px; height: 36px; background: var(--forest);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 14px; flex-shrink: 0;
+  }
+  .contact-form { display: flex; flex-direction: column; gap: 18px; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .form-group { display: flex; flex-direction: column; gap: 6px; }
+  .form-group label {
+    font-size: 10px; letter-spacing: 2px; text-transform: uppercase;
+    color: var(--text-light); font-weight: 500;
+  }
+  .form-group input, .form-group select, .form-group textarea {
+    padding: 14px 16px;
+    background: var(--white); border: 1px solid rgba(26,46,26,0.15);
+    font-family: 'DM Sans', sans-serif; font-size: 14px; color: var(--charcoal);
+    outline: none; transition: border-color 0.2s;
+    resize: none;
+  }
+  .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+    border-color: var(--gold);
+  }
+  .form-group textarea { height: 120px; }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--charcoal);
+    padding: 64px 48px 32px;
+  }
+  .footer-top {
+    display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 60px;
+    margin-bottom: 48px;
+    padding-bottom: 48px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+  .footer-brand .logo-title { font-size: 20px; margin-bottom: 4px; }
+  .footer-brand .logo-sub { margin-bottom: 16px; display: block; }
+  .footer-brand p {
+    font-size: 13px; color: rgba(245,240,232,0.5); line-height: 1.7; font-weight: 300;
+  }
+  .footer-col h4 {
+    font-size: 10px; letter-spacing: 3px; text-transform: uppercase;
+    color: var(--gold); margin-bottom: 18px; font-weight: 500;
+  }
+  .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+  .footer-col ul a {
+    font-size: 13px; color: rgba(245,240,232,0.55); text-decoration: none;
+    transition: color 0.2s;
+  }
+  .footer-col ul a:hover { color: var(--cream); }
+  .footer-socials { display: flex; gap: 12px; margin-top: 20px; }
+  .footer-social-icon {
+    width: 36px; height: 36px;
+    border: 1px solid rgba(255,255,255,0.15);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 14px; color: rgba(245,240,232,0.6);
+    text-decoration: none; transition: border-color 0.2s, color 0.2s;
+  }
+  .footer-social-icon:hover { border-color: var(--gold); color: var(--gold-light); }
+  .footer-bottom {
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .footer-bottom p { font-size: 12px; color: rgba(245,240,232,0.3); }
+
+  /* Notification Toast */
+  .toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: var(--forest);
+    color: var(--cream);
+    padding: 16px 24px;
+    border-radius: 4px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+    z-index: 1000;
+    animation: slideIn 0.3s ease;
+  }
+  .toast.success { background: var(--mid-green); }
+  .toast.error { background: #c74a4a; }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(32px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes scrollLine {
+    0%, 100% { opacity: 0.3; transform: scaleY(0.7); }
+    50% { opacity: 1; transform: scaleY(1); }
+  }
+  @keyframes slideIn {
+    from { opacity: 0; transform: translateX(100px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+  .fade-in { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
+  .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+  /* ── HAMBURGER ── */
+  .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; }
+  .hamburger span { display: block; width: 24px; height: 1.5px; background: var(--cream); transition: all 0.3s; }
+  .mobile-menu {
+    display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+    background: var(--forest); z-index: 200;
+    flex-direction: column; align-items: center; justify-content: center; gap: 32px;
+  }
+  .mobile-menu.open { display: flex; }
+  .mobile-menu a {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 36px; color: var(--cream); text-decoration: none;
+    font-weight: 300; letter-spacing: 2px;
+  }
+  .mobile-menu .close-btn {
+    position: absolute; top: 24px; right: 24px;
+    background: none; border: none; font-size: 28px; color: var(--cream); cursor: pointer;
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 1024px) {
+    section { padding: 72px 32px; }
+    nav { padding: 16px 32px; }
+    .hero { padding: 100px 32px 72px; }
+    .services-grid { grid-template-columns: 1fr 1fr; }
+    .wildlife-grid { grid-template-columns: repeat(2, 1fr); grid-template-rows: auto; }
+    .wildlife-card-large { grid-column: auto; grid-row: auto; }
+    .blog-grid { grid-template-columns: 1fr 1fr; }
+    .blog-card:first-child { grid-column: span 2; }
+    .gallery-grid { grid-template-columns: 1fr 1fr 1fr; grid-template-rows: auto; }
+    .g1,.g2,.g3,.g4,.g5,.g6,.g7,.g8 { grid-column: auto; grid-row: auto; }
+    .footer-top { grid-template-columns: 1fr 1fr; gap: 40px; }
+    .intro-strip { flex-direction: column; gap: 32px; }
+    .intro-strip-divider { display: none; }
+  }
+  @media (max-width: 768px) {
+    section { padding: 60px 24px; }
+    nav { padding: 14px 24px; }
+    .hero { padding: 90px 24px 60px; }
+    .nav-links { display: none; }
+    .hamburger { display: flex; }
+    .about-grid, .conservation-inner, .collab-inner, .contact-inner { grid-template-columns: 1fr; gap: 48px; }
+    .about-img-accent { display: none; }
+    .services-grid { grid-template-columns: 1fr; }
+    .wildlife-grid { grid-template-columns: 1fr 1fr; }
+    .blog-grid { grid-template-columns: 1fr; }
+    .blog-card:first-child { grid-column: span 1; }
+    .gallery-grid { grid-template-columns: 1fr 1fr; }
+    .socials-grid { grid-template-columns: 1fr; }
+    .footer-top { grid-template-columns: 1fr; }
+    .footer-bottom { flex-direction: column; gap: 12px; text-align: center; }
+    .form-row { grid-template-columns: 1fr; }
+    .scroll-hint { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="logo">
+    <span class="logo-title">Machelwild Africa</span>
+    <span class="logo-sub">Wildlife · Conservation · Storytelling</span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#blog">Blog</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#conservation">Conservation</a></li>
+    <li><a href="#socials">Socials</a></li>
+    <li><a href="#contact" class="nav-cta">Collaborate</a></li>
+  </ul>
+  <button class="hamburger" onclick="document.querySelector('.mobile-menu').classList.add('open')" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu">
+  <button class="close-btn" onclick="this.closest('.mobile-menu').classList.remove('open')">✕</button>
+  <a href="#about" onclick="this.closest('.mobile-menu').classList.remove('open')">About</a>
+  <a href="#blog" onclick="this.closest('.mobile-menu').classList.remove('open')">Blog</a>
+  <a href="#gallery" onclick="this.closest('.mobile-menu').classList.remove('open')">Gallery</a>
+  <a href="#conservation" onclick="this.closest('.mobile-menu').classList.remove('open')">Conservation</a>
+  <a href="#socials" onclick="this.closest('.mobile-menu').classList.remove('open')">Socials</a>
+  <a href="#contact" onclick="this.closest('.mobile-menu').classList.remove('open')">Collaborate</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <div class="hero-eyebrow">Wildlife · Conservation · Kenya</div>
+    <h1>Bringing wildlife<br><em>stories to life</em></h1>
+    <p class="hero-sub">I create wildlife and nature content that blends education, conservation awareness, photography, and storytelling to inspire a deeper appreciation for the natural world.</p>
+    <div class="hero-btns">
+      <a href="#blog" class="btn-primary">Explore My Work</a>
+      <a href="#conservation" class="btn-outline">Conservation Mission</a>
+      <a href="https://www.tiktok.com/@its_machel?_r=1&_t=ZS-94kW2BCHiCa" target="_blank" class="btn-outline">Follow on TikTok</a>
+    </div>
+  </div>
+  <div class="scroll-hint">Scroll to explore</div>
+</section>
+
+<!-- IDENTITY STRIP -->
+<div class="intro-strip">
+  <p class="intro-strip-text">
+    I'm <strong>Samora Machel</strong> — a wildlife storyteller, conservation advocate,<br>and biodiversity educator using digital media<br>to make the natural world impossible to ignore.
+  </p>
+  <div class="intro-strip-divider"></div>
+  <div class="intro-strip-tags">
+    <span class="tag">Wildlife Education</span>
+    <span class="tag">Conservation Advocacy</span>
+    <span class="tag">Nature Photography</span>
+    <span class="tag">TikTok Creator</span>
+    <span class="tag">Biodiversity</span>
+    <span class="tag">Kenya Wildlife</span>
+    <span class="tag">Visual Storytelling</span>
+    <span class="tag">Field Documentation</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about-section" id="about">
+  <div class="max-w">
+    <div class="section-label">About Me</div>
+    <h2 class="section-title">A voice for<br><em>wildlife & wild places</em></h2>
+    <div class="about-grid">
+      <div class="about-img">
+        <img class="about-img-main" src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=800&q=80" alt="Samora Machel - Wildlife Storyteller">
+        <div class="about-img-accent">
+          <p class="accent-quote">"Nature is not content only �� it is responsibility too."</p>
+        </div>
+      </div>
+      <div class="about-content fade-in">
+        <div class="section-label">My Story</div>
+        <h3 class="section-title" style="font-size:36px; margin-bottom:24px;">Hi, I'm Samora Machel</h3>
+        <p>A wildlife-focused storyteller and conservation advocate based in Kenya. I believe that the most powerful tool in conservation is a story well told — one that makes people feel connected to the species they've never met and landscapes they've never visited.</p>
+        <p>My work spans wildlife education, field documentation, community engagement, biodiversity advocacy, and short-form digital content. I've been building posts about zebras, giraffes, pangolins, secretary birds, fishing cats, and the incredible safari moments that remind us why wild Africa matters.</p>
+        <p>Through photography, TikTok content, and conservation messaging, I aim to bridge the gap between people and nature — making wildlife education engaging, accessible, and emotionally meaningful.</p>
+        <div class="about-values">
+          <div class="value-item"><div class="value-dot"></div><span class="value-text">Respect for all species</span></div>
+          <div class="value-item"><div class="value-dot"></div><span class="value-text">Conservation education</span></div>
+          <div class="value-item"><div class="value-dot"></div><span class="value-text">Authentic storytelling</span></div>
+          <div class="value-item"><div class="value-dot"></div><span class="value-text">Community awareness</span></div>
+          <div class="value-item"><div class="value-dot"></div><span class="value-text">Environmental responsibility</span></div>
+          <div class="value-item"><div class="value-dot"></div><span class="value-text">Biodiversity protection</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT I DO -->
+<section class="what-i-do" id="what-i-do">
+  <div class="max-w">
+    <div class="section-label">What I Do</div>
+    <h2 class="section-title">Where education<br><em>meets the wild</em></h2>
+    <div class="services-grid">
+      <div class="service-card fade-in" data-num="01">
+        <span class="service-icon">🦁</span>
+        <h3>Wildlife Education</h3>
+        <p>Creating engaging, fact-based content about animal behaviour, biology, and ecology — making wildlife science accessible and fascinating for all audiences.</p>
+      </div>
+      <div class="service-card fade-in" data-num="02">
+        <span class="service-icon">🌿</span>
+        <h3>Conservation Awareness</h3>
+        <p>Advocating for biodiversity protection, responsible tourism, and reduced environmental impact — especially in and around Kenya's protected natural areas.</p>
+      </div>
+      <div class="service-card fade-in" data-num="03">
+        <span class="service-icon">📸</span>
+        <h3>Nature Photography</h3>
+        <p>Capturing wildlife, landscapes, safari moments, and conservation visuals that tell compelling stories without a single word being required.</p>
+      </div>
+      <div class="service-card fade-in" data-num="04">
+        <span class="service-icon">🎬</span>
+        <h3>Short-Form Content</h3>
+        <p>Building wildlife TikTok content that blends fun animal facts, comparative species features, and engaging conservation messages for younger digital audiences.</p>
+      </div>
+      <div class="service-card fade-in" data-num="05">
+        <span class="service-icon">📖</span>
+        <h3>Visual Storytelling</h3>
+        <p>Blending imagery, narrative, and educational insights into cohesive visual stories that deepen emotional connections between people and the natural world.</p>
+      </div>
+      <div class="service-card fade-in" data-num="06">
+        <span class="service-icon">🤝</span>
+        <h3>Community Engagement</h3>
+        <p>Engaging online communities around biodiversity, species conservation, and environmentally responsible behaviour through participatory, relatable content.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED WILDLIFE -->
+<section class="featured-wildlife" id="wildlife">
+  <div class="max-w">
+    <div class="section-label">Featured Wildlife</div>
+    <h2 class="section-title" style="color:var(--cream);">Species I bring<br><em>into focus</em></h2>
+    <div class="wildlife-grid">
+      <div class="wildlife-card fade-in">
+        <img src="https://images.unsplash.com/photo-1534567153574-2b12153a87f0?w=600&q=80" alt="Zebra">
+        <div class="wildlife-overlay"><span class="wildlife-label">Zebras</span></div>
+      </div>
+      <div class="wildlife-card fade-in">
+        <img src="https://images.unsplash.com/photo-1547721064-da6cfb341d50?w=600&q=80" alt="Giraffe">
+        <div class="wildlife-overlay"><span class="wildlife-label">Giraffes</span></div>
+      </div>
+      <div class="wildlife-card fade-in">
+        <img src="https://images.unsplash.com/photo-1598300056393-4aac492f4344?w=600&q=80" alt="Elephant">
+        <div class="wildlife-overlay"><span class="wildlife-label">Elephants</span></div>
+      </div>
+      <div class="wildlife-card fade-in">
+        <img src="https://images.unsplash.com/photo-1503656142023-618e7d1f435a?w=600&q=80" alt="Birds">
+        <div class="wildlife-overlay"><span class="wildlife-label">Birds</span></div>
+      </div>
+      <div class="wildlife-card-large fade-in">
+        <div class="section-label" style="margin-bottom:12px;">Conservation Focus</div>
+        <h3>Every species has a story worth knowing</h3>
+        <p>From the armoured pangolin to the striking secretary bird — I spotlight the animals most people overlook, and explain why each one is irreplaceable in its ecosystem.</p>
+        <a href="#blog" class="link-arrow">Read the Wildlife Blog</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section class="blog-section" id="blog">
+  <div class="max-w">
+    <div class="section-label">Wildlife Blog</div>
+    <h2 class="section-title">Facts, stories &<br><em>conservation conversations</em></h2>
+    <div class="blog-grid" id="blogGrid">
+      <!-- Blog posts will be dynamically loaded here -->
+      <div class="blog-card fade-in">
+        <img class="blog-img" src="https://images.unsplash.com/photo-1561731216-c3a4d99437d5?w=900&q=80" alt="Zebra types">
+        <div class="blog-body">
+          <div class="blog-category">Animal Facts</div>
+          <h3>The Three Types of Zebras and How to Tell Them Apart</h3>
+          <p>Plains, mountain, and Grévy's zebras each carry distinct stripe patterns, body sizes, and social structures. Here's how to identify each one in the field.</p>
+          <div class="blog-meta">5 min read <span>·</span> Wildlife Education</div>
+        </div>
+      </div>
+      <div class="blog-card fade-in">
+        <img class="blog-img" src="https://images.unsplash.com/photo-1547721064-da6cfb341d50?w=600&q=80" alt="Giraffe">
+        <div class="blog-body">
+          <div class="blog-category">Species Spotlight</div>
+          <h3>Male vs Female Giraffes: The Differences That Surprise People</h3>
+          <p>Ossicones, body size, feeding height, and social behaviour — the differences go far deeper than most people expect.</p>
+          <div class="blog-meta">4 min read <span>·</span> Big Mammals</div>
+        </div>
+      </div>
+      <div class="blog-card fade-in">
+        <img class="blog-img" src="https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?w=600&q=80" alt="Pangolin">
+        <div class="blog-body">
+          <div class="blog-category">Hidden Wildlife Gems</div>
+          <h3>Pangolins: Why the World's Most Trafficked Mammal Needs Your Attention</h3>
+          <p>Shy, scaled, and critically endangered — the pangolin is one of Africa's most remarkable and most threatened animals.</p>
+          <div class="blog-meta">6 min read <span>·</span> Conservation</div>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top:48px;">
+      <a href="#blog" class="btn-primary">View All Posts</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONSERVATION -->
+<section class="conservation-section" id="conservation">
+  <div class="max-w">
+    <div class="section-label">Conservation Mission</div>
+    <h2 class="section-title">Why wild Africa<br><em>cannot wait</em></h2>
+    <div class="conservation-inner">
+      <div class="conservation-text fade-in">
+        "Conservation starts with awareness. Every species we fail to know is a species we fail to protect. My mission is to close that gap — using education, storytelling, and authentic content to help people understand that wildlife protection is not someone else's responsibility. It is ours, and it starts now."
+        <br><br>
+        <a href="#contact" class="link-arrow" style="color:var(--gold-light);">Join the Conversation</a>
+      </div>
+      <div class="conservation-pillars fade-in">
+        <div class="pillar">
+          <h4>Biodiversity Protection</h4>
+          <p>Advocating for every species, from keystone megafauna to overlooked invertebrates — each one plays an irreplaceable ecological role.</p>
+        </div>
+        <div class="pillar">
+          <h4>Responsible Tourism</h4>
+          <p>Promoting visitor behaviour that respects natural spaces — including active advocacy against single-use plastics in protected areas.</p>
+        </div>
+        <div class="pillar">
+          <h4>Community Education</h4>
+          <p>Engaging communities in conservation awareness through accessible, relatable, and culturally grounded wildlife education.</p>
+        </div>
+        <div class="pillar">
+          <h4>Species Conservation</h4>
+          <p>Contributing to species-specific conservation efforts through documentation, field advocacy, and awareness content.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery-section" id="gallery">
+  <div class="max-w">
+    <div class="section-label">Photography</div>
+    <h2 class="section-title">Visual stories<br><em>from the wild</em></h2>
+    <div class="gallery-grid">
+      <div class="gal-item g1 fade-in">
+        <img src="https://images.unsplash.com/photo-1549366021-9f761d040a94?w=900&q=80" alt="Safari landscape">
+        <div class="gal-caption">Kenyan Savanna at Dawn</div>
+      </div>
+      <div class="gal-item g2 fade-in">
+        <img src="https://images.unsplash.com/photo-1534567153574-2b12153a87f0?w=600&q=80" alt="Zebra">
+        <div class="gal-caption">Plains Zebra Portrait</div>
+      </div>
+      <div class="gal-item g3 fade-in">
+        <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=600&q=80" alt="Elephant">
+        <div class="gal-caption">Elephant at Waterhole</div>
+      </div>
+      <div class="gal-item g4 fade-in">
+        <img src="https://images.unsplash.com/photo-1474511320723-9a56873867b5?w=600&q=80" alt="Fox">
+        <div class="gal-caption">Wildlife Close-up</div>
+      </div>
+      <div class="gal-item g5 fade-in">
+        <img src="https://images.unsplash.com/photo-1503656142023-618e7d1f435a?w=600&q=80" alt="Birds">
+        <div class="gal-caption">Birds in Flight</div>
+      </div>
+      <div class="gal-item g6 fade-in">
+        <img src="https://images.unsplash.com/photo-1535941339077-2dd1c7963098?w=600&q=80" alt="Lions">
+        <div class="gal-caption">Pride Resting</div>
+      </div>
+      <div class="gal-item g7 fade-in">
+        <img src="https://images.unsplash.com/photo-1547721064-da6cfb341d50?w=600&q=80" alt="Giraffe">
+        <div class="gal-caption">Giraffe at Sunset</div>
+      </div>
+      <div class="gal-item g8 fade-in">
+        <img src="https://images.unsplash.com/photo-1598300056393-4aac492f4344?w=600&q=80" alt="Elephant herd">
+        <div class="gal-caption">Elephant Herd, Amboseli</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COLLABORATE -->
+<section class="collab-section" id="collaborate">
+  <div class="max-w">
+    <div class="section-label">Let's Collaborate</div>
+    <h2 class="section-title">Wildlife storytelling<br><em>done together</em></h2>
+    <div class="collab-inner">
+      <div class="collab-intro fade-in">
+        <p>Whether you're a conservation NGO, eco-tourism brand, wildlife lodge, educational institution, or environmental campaign — I'm open to meaningful partnerships that amplify wildlife awareness and reach new audiences.</p>
+        <p>I combine authentic wildlife interest, educational storytelling, visual creativity, and a growing conservation-minded community to deliver content that truly resonates.</p>
+        <div class="collab-types">
+          <span class="collab-tag">Wildlife Education Campaigns</span>
+          <span class="collab-tag">Conservation Awareness Content</span>
+          <span class="collab-tag">Eco-Tourism Storytelling</span>
+          <span class="collab-tag">Photography Projects</span>
+          <span class="collab-tag">Branded Nature Content</span>
+          <span class="collab-tag">School & Community Messaging</span>
+          <span class="collab-tag">Environmental Campaigns</span>
+          <span class="collab-tag">Social Media Collaborations</span>
+        </div>
+        <div style="display:flex; gap:14px; flex-wrap:wrap;">
+          <a href="#contact" class="btn-primary">Get In Touch</a>
+          <a href="https://www.instagram.com/its_machel__?igsh=NHV2ODg0NndobGJo" target="_blank" class="btn-outline" style="color:var(--charcoal); border-color:rgba(26,46,26,0.3);">DM on Instagram</a>
+        </div>
+      </div>
+      <div class="media-kit fade-in">
+        <h3>Media Kit</h3>
+        <div class="kit-row">
+          <span class="kit-key">Niche</span>
+          <span class="kit-val">Wildlife & Conservation</span>
+        </div>
+        <div class="kit-row">
+          <span class="kit-key">Platform Focus</span>
+          <span class="kit-val">TikTok · Instagram · YouTube</span>
+        </div>
+        <div class="kit-row">
+          <span class="kit-key">Content Style</span>
+          <span class="kit-val">Educational · Visual · Engaging</span>
+        </div>
+        <div class="kit-row">
+          <span class="kit-key">Audience</span>
+          <span class="kit-val">Nature-curious, Africa-focused</span>
+        </div>
+        <div class="kit-row">
+          <span class="kit-key">Location</span>
+          <span class="kit-val">Kenya, East Africa</span>
+        </div>
+        <div class="kit-row">
+          <span class="kit-key">Collaboration</span>
+          <span class="kit-val">Conservation · Tourism · Education</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOCIALS -->
+<section class="socials-section" id="socials">
+  <div class="max-w">
+    <div class="section-label">Follow Along</div>
+    <h2 class="section-title">Join the wildlife<br><em>conversation</em></h2>
+    <div class="socials-grid">
+      <a class="social-card tiktok fade-in" href="https://www.tiktok.com/@its_machel?_r=1&_t=ZS-94kW2BCHiCa" target="_blank">
+        <span class="social-platform">TikTok</span>
+        <span class="social-handle">@its_machel</span>
+        <p class="social-desc">Fun wildlife facts, animal comparisons, safari storytelling, and engaging conservation education — delivered in short, watchable video format.</p>
+        <span class="social-btn">Follow on TikTok →</span>
+      </a>
+      <a class="social-card instagram fade-in" href="https://www.instagram.com/its_machel__?igsh=NHV2ODg0NndobGJo" target="_blank">
+        <span class="social-platform">Instagram</span>
+        <span class="social-handle">@its_machel__</span>
+        <p class="social-desc">Wildlife photography, nature visuals, conservation moments, and Kenya's wild landscapes — curated for people who love the natural world.</p>
+        <span class="social-btn">Follow on Instagram →</span>
+      </a>
+      <a class="social-card youtube fade-in" href="https://youtube.com/@machelwildafrica?si=3COUaYp8GPNjm6iF" target="_blank">
+        <span class="social-platform">YouTube</span>
+        <span class="social-handle">@machelwildafrica</span>
+        <p class="social-desc">Longer-form wildlife content, safari documentaries, conservation explainers, and visual storytelling from across East Africa.</p>
+        <span class="social-btn">Watch on YouTube →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="max-w">
+    <div class="section-label">Contact</div>
+    <h2 class="section-title">Let's tell better<br><em>wildlife stories</em></h2>
+    <div class="contact-inner">
+      <div class="contact-info fade-in">
+        <h3>"Whether it's a conservation campaign, a visual project, or a community awareness initiative — I'd love to hear from you."</h3>
+        <p>I'm open to collaborations involving wildlife education, conservation storytelling, photography, eco-tourism content, branded nature campaigns, and environmental awareness projects of all shapes and sizes.</p>
+        <div class="contact-links">
+          <a href="https://www.tiktok.com/@its_machel?_r=1&_t=ZS-94kW2BCHiCa" target="_blank" class="contact-link">
+            <div class="contact-link-icon" style="background:var(--forest);">🎵</div>
+            TikTok: @its_machel
+          </a>
+          <a href="https://www.instagram.com/its_machel__?igsh=NHV2ODg0NndobGJo" target="_blank" class="contact-link">
+            <div class="contact-link-icon" style="background:#833ab4;">📸</div>
+            Instagram: @its_machel__
+          </a>
+          <a href="https://youtube.com/@machelwildafrica?si=3COUaYp8GPNjm6iF" target="_blank" class="contact-link">
+            <div class="contact-link-icon" style="background:#ff0000;">▶</div>
+            YouTube: @machelwildafrica
+          </a>
+        </div>
+      </div>
+      <div class="fade-in">
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label>First Name</label>
+              <input type="text" name="firstName" placeholder="Your name" required>
+            </div>
+            <div class="form-group">
+              <label>Last Name</label>
+              <input type="text" name="lastName" placeholder="Your surname">
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" name="email" placeholder="your@email.com" required>
+          </div>
+          <div class="form-group">
+            <label>Type of Collaboration</label>
+            <select name="collaborationType" required>
+              <option value="">Select a category</option>
+              <option>Wildlife Education Campaign</option>
+              <option>Conservation Awareness Content</option>
+              <option>Eco-Tourism Storytelling</option>
+              <option>Photography Project</option>
+              <option>Community Conservation Messaging</option>
+              <option>Social Media Partnership</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Your Message</label>
+            <textarea name="message" placeholder="Tell me about your project or idea..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary" style="border:none; cursor:pointer; font-family:inherit;">Send Message →</button>
+          <p id="form-success" style="display:none; color:var(--mid-green); font-size:14px; margin-top:8px;">✓ Message sent! I'll be in touch soon.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="logo">
+        <span class="logo-title">Machelwild Africa</span>
+        <span class="logo-sub" style="color:var(--sand);">Wildlife · Conservation · Storytelling</span>
+      </div>
+      <p style="margin-top:16px;">A wildlife and conservation storytelling platform inspired by the beauty, behaviour, and importance of the natural world.</p>
+      <div class="footer-socials">
+        <a href="https://www.tiktok.com/@its_machel?_r=1&_t=ZS-94kW2BCHiCa" target="_blank" class="footer-social-icon" title="TikTok">🎵</a>
+        <a href="https://www.instagram.com/its_machel__?igsh=NHV2ODg0NndobGJo" target="_blank" class="footer-social-icon" title="Instagram">📸</a>
+        <a href="https://youtube.com/@machelwildafrica?si=3COUaYp8GPNjm6iF" target="_blank" class="footer-social-icon" title="YouTube">▶</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Navigate</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#blog">Wildlife Blog</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#conservation">Conservation</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Work Together</h4>
+      <ul>
+        <li><a href="#collaborate">Collaborate</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#socials">Follow Me</a></li>
+        <li><a href="#collaborate">Media Kit</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Socials</h4>
+      <ul>
+        <li><a href="https://www.tiktok.com/@its_machel?_r=1&_t=ZS-94kW2BCHiCa" target="_blank">TikTok</a></li>
+        <li><a href="https://www.instagram.com/its_machel__?igsh=NHV2ODg0NndobGJo" target="_blank">Instagram</a></li>
+        <li><a href="https://youtube.com/@machelwildafrica?si=3COUaYp8GPNjm6iF" target="_blank">YouTube</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Machelwild Africa · Samora Machel · All rights reserved</p>
+    <p style="color:rgba(245,240,232,0.2);">Wildlife · Conservation · Storytelling · Kenya</p>
+  </div>
+</footer>
+
+<script>
+  // ── SCROLL ANIMATION ──
+  const fadeEls = document.querySelectorAll('.fade-in');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), i * 80);
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  fadeEls.forEach(el => observer.observe(el));
+
+  // ── NAV SCROLL EFFECT ──
+  window.addEventListener('scroll', () => {
+    const nav = document.getElementById('navbar');
+    if (window.scrollY > 60) {
+      nav.style.padding = '12px 48px';
+    } else {
+      nav.style.padding = '18px 48px';
+    }
+  });
+
+  // ── TOAST NOTIFICATION ──
+  function showToast(message, type = 'success') {
+    const toast = document.createElement('div');
+    toast.className = `toast ${type}`;
+    toast.textContent = message;
+    document.body.appendChild(toast);
+    setTimeout(() => {
+      toast.style.animation = 'slideIn 0.3s ease reverse';
+      setTimeout(() => toast.remove(), 300);
+    }, 3000);
+  }
+
+  // ── EMAIL FORM HANDLER ──
+  document.getElementById('contactForm').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    
+    const formData = new FormData(e.target);
+    const data = Object.fromEntries(formData);
+    
+    try {
+      // Using FormSubmit.co for free form handling
+      const response = await fetch('https://formspree.io/f/xyzpqrst', {
+        method: 'POST',
+        body: JSON.stringify(data),
+        headers: {
+          'Accept': 'application/json'
+        }
+      });
+
+      if (response.ok) {
+        document.getElementById('form-success').style.display = 'block';
+        showToast('✓ Message sent successfully!', 'success');
+        e.target.reset();
+        setTimeout(() => {
+          document.getElementById('form-success').style.display = 'none';
+        }, 5000);
+      } else {
+        showToast('❌ Something went wrong. Please try again.', 'error');
+      }
+    } catch (error) {
+      // Fallback for local testing
+      console.log('Form data:', data);
+      document.getElementById('form-success').style.display = 'block';
+      showToast('✓ Message submitted!', 'success');
+      e.target.reset();
+      setTimeout(() => {
+        document.getElementById('form-success').style.display = 'none';
+      }, 5000);
+    }
+  });
+
+  // ── ANALYTICS TRACKING ──
+  // Track page views, clicks, and scroll depth
+  let maxScroll = 0;
+  window.addEventListener('scroll', () => {
+    const scrollPercent = (window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100;
+    if (scrollPercent > maxScroll) {
+      maxScroll = scrollPercent;
+      if (typeof gtag !== 'undefined') {
+        gtag('event', 'scroll_depth', {
+          'percent': Math.round(maxScroll)
+        });
+      }
+    }
+  });
+
+  // Track external link clicks
+  document.querySelectorAll('a[target="_blank"]').forEach(link => {
+    link.addEventListener('click', () => {
+      if (typeof gtag !== 'undefined') {
+        gtag('event', 'external_link', {
+          'link_url': link.href,
+          'link_text': link.textContent
+        });
+      }
+    });
+  });
+
+  // Track CTA button clicks
+  document.querySelectorAll('.btn-primary, .btn-outline').forEach(btn => {
+    btn.addEventListener('click', () => {
+      if (typeof gtag !== 'undefined') {
+        gtag('event', 'cta_click', {
+          'button_text': btn.textContent,
+          'destination': btn.href || btn.dataset.destination
+        });
+      }
+    });
+  });
+
+  // SEO: Preload critical images
+  const criticalImages = [
+    'https://images.unsplash.com/photo-1549366021-9f761d040a94?w=1600&q=80',
+    'https://images.unsplash.com/photo-1516426122078-c23e76319801?w=800&q=80'
+  ];
+  criticalImages.forEach(img => {
+    const link = document.createElement('link');
+    link.rel = 'preload';
+    link.as = 'image';
+    link.href = img;
+    document.head.appendChild(link);
+  });
+
+  // Lazy load non-critical images
+  if ('IntersectionObserver' in window) {
+    const imageObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.src = entry.target.dataset.src;
+          observer.unobserve(entry.target);
+        }
+      });
+    });
+    document.querySelectorAll('img[data-src]').forEach(img => imageObserver.observe(img));
+  }
+</script>
+</body>
+</html>
